@@ -28,8 +28,6 @@ jobs:
             echo "No data changes."
             exit 0
           fi
-          # Installs from the package record its commit but not the commit's date, so the
-          # data carries it, stamped with the same instant as the commit.
           stamp="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
           printf '{"committed_at": "%s"}\n' "$stamp" > "$VENDOR_DIR/snapshot.json"
           git add "$VENDOR_DIR/snapshot.json"
