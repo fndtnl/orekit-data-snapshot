@@ -9,7 +9,7 @@ permissions:
 
 jobs:
   update:
-    runs-on: blacksmith-2vcpu-ubuntu-2404-arm
+    runs-on: ubuntu-24.04
     env:
       VENDOR_DIR: orekit/orekit-data
     steps:
